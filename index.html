@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORION COLONY ASSISTANT</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ORION COLONY ASSISTANT</h1>
+    <div>
+      <span id="username"></span>
+      <button id="themeToggle">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Калькулятор веса</h2>
+      <input type="number" id="earthWeight" placeholder="Вес на Земле (кг)">
+      <button onclick="calcWeight()">Рассчитать</button>
+      <p id="marsWeight"></p>
+    </section>
+
+    <section>
+      <h2>Конвертер времени</h2>
+      <input type="number" id="earthDays" placeholder="Дни на Земле">
+      <button onclick="convertTime()">Конвертировать</button>
+      <p id="marsDays"></p>
+    </section>
+
+    <section>
+      <h2>Калькулятор кислорода</h2>
+      <input type="number" id="oxygenVolume" placeholder="Объем (л)">
+      <input type="number" id="peopleCount" placeholder="Кол-во человек">
+      <button onclick="calcOxygen()">Рассчитать</button>
+      <p id="oxygenResult"></p>
+    </section>
+
+    <section>
+      <h2>Модули колонии</h2>
+      <div class="cards">
+        <div class="card" onclick="openModal('habitat')">
+          <img src="images/habitat.jpg">
+          <p>Жилой модуль</p>
+        </div>
+        <div class="card" onclick="openModal('oxygen')">
+          <img src="images/oxygen.jpg">
+          <p>Кислородный блок</p>
+        </div>
+        <div class="card" onclick="openModal('rover')">
+          <img src="images/rover.jpg">
+          <p>Ровер</p>
+        </div>
+        <div class="card" onclick="openModal('shuttle')">
+          <img src="images/shuttle.jpg">
+          <p>Шаттл</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal()">&times;</span>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
